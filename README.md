@@ -89,7 +89,5 @@ Run the application:
 
 ## Limitations
 
-## Limitations
-
 - Full text encoding support is limited to `0x00` (ISO-8859-1).
 - `0x01` (UTF-16 with BOM) has partial support for display only. Other text encodings are not supported.
