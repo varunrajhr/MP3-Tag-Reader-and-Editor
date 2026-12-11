@@ -57,10 +57,10 @@ ModeType check_mode(int argc, char *argv[])
 void help_view()
 {
     printf("USAGE:\n");
-    printf("    To view tag:        ./a.out -v <file.mp3>\n");
-    printf("    To edit tag:        ./a.out -e <OPTION> \"<value>\" <file.mp3>\n");
-    printf("    To delete tag:      ./a.out -d <OPTION> <file.mp3>\n");
-    printf("    To extract image:   ./a.out -x <file.mp3>\n");
+    printf("    To view tag:        ./mp3tag.exe -v <file.mp3>\n");
+    printf("    To edit tag:        ./mp3tag.exe -e <OPTION> \"<value>\" <file.mp3>\n");
+    printf("    To delete tag:      ./mp3tag.exe -d <OPTION> <file.mp3>\n");
+    printf("    To extract image:   ./mp3tag.exe -x <file.mp3>\n");
     printf("OPTION:\n");
     printf("    -t  song title.\n");
     printf("    -a  artist name.\n");
